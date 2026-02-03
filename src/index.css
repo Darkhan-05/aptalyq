@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-sea: #1a0b2e;
+  --color-royal-purple: #581c87;
+  --color-neon-purple: #d946ef;
+  --color-neon-cyan: #06b6d4;
+  --color-glass: rgba(255, 255, 255, 0.1);
+  --color-glass-border: rgba(255, 255, 255, 0.2);
+
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+body {
+  background-color: var(--color-deep-sea);
+  color: white;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.glass-panel {
+  background: var(--color-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-glass-border);
+}
